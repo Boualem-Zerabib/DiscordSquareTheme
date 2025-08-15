@@ -98,12 +98,12 @@
 }
 
 .theme-dark {
-	--dplus-backdrop: url(https://i.imgur.com/3AiL3yN.png);
+	--dplus-backdrop: url();
 	
 	/* accent color is used for things like buttons */
-	--dplus-accent-color-hue: 320; /* hue in HSL */
-	--dplus-accent-color-saturation: 60%; /* saturation in HSL */
-	--dplus-accent-color-lightness: 31%; /* lightness in HSL */
+	--dplus-accent-color-hue: 0; /* hue in HSL */
+	--dplus-accent-color-saturation: 0%; /* saturation in HSL */
+	--dplus-accent-color-lightness: 0%; /* lightness in HSL */
 	
 	/* foreground color affects icons, text, and many other things in the UI */
 	--dplus-foreground-color-hue-base: 210; /* based on vanilla --text-normal hue */
@@ -119,7 +119,7 @@
     /* see help documentation on what will work with this variable: */
 }
 .theme-light {
-	--dplus-backdrop: url(https://i.imgur.com/3AiL3yN.png);
+	--dplus-backdrop: url();
 	
 	/* accent color is used for things like buttons */
 	--dplus-accent-color-hue: 320; /* hue in HSL */
